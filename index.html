@@ -1,0 +1,429 @@
+<!DOCTYPE html>
+<html class="scroll-smooth" lang="en">
+<head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>Abdulfetah Kedir | Bridging Medicine and Code</title>
+<meta name="description" content="Anesthesia student at Addis Ababa University bridging healthcare and technology. Portfolio of clinical-software projects: Anesthesia Student Portal &amp; CPVS."/>
+
+<!-- Fonts -->
+<link href="https://fonts.googleapis.com" rel="preconnect"/>
+<link crossorigin="" href="https://fonts.gstatic.com" rel="preconnect"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@500&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Geist:wght@400;500;600;700&amp;display=swap" rel="stylesheet"/>
+
+<!-- Compiled Tailwind build (no runtime CDN dependency) -->
+<link rel="stylesheet" href="dist/output.css"/>
+
+<script>
+  // Prevent theme flash: set class before paint
+  (function () {
+    var saved = localStorage.getItem('theme');
+    var prefersDark = window.matchMedia('(prefers-color-scheme: dark)').matches;
+    var theme = saved || (prefersDark ? 'dark' : 'light');
+    if (theme === 'dark') document.documentElement.classList.add('dark');
+  })();
+</script>
+</head>
+
+<body class="bg-background text-on-background font-body-md selection:bg-lime selection:text-[#1a1a1a] min-h-screen flex flex-col overflow-x-hidden transition-colors duration-300">
+
+<!-- TopNavBar -->
+<nav class="w-full z-50 bg-background/80 backdrop-blur-md border-b-2 border-outline-variant py-4 sticky top-0">
+  <div class="flex justify-between items-center px-5 md:px-margin-desktop max-w-container-max mx-auto">
+    <a class="font-headline-md text-headline-md font-bold tracking-tight text-on-surface hover:text-lime transition-colors flex items-center gap-2" href="#">
+      <span class="material-symbols-outlined text-lime">code</span>
+      Abdulfetah
+    </a>
+
+    <!-- Desktop Navigation -->
+    <div class="hidden md:flex items-center gap-8 font-body-md font-medium">
+      <a class="text-on-surface hover:text-lime transition-colors" href="#about">About me</a>
+      <a class="text-on-surface hover:text-lime transition-colors" href="#skills">Services</a>
+      <a class="text-on-surface hover:text-lime transition-colors" href="#projects">Use Cases</a>
+      <a class="text-on-surface hover:text-lime transition-colors" href="#education">Education</a>
+    </div>
+
+    <div class="flex items-center gap-3 md:gap-4">
+      <!-- Theme Toggle -->
+      <button id="theme-toggle" class="theme-toggle" aria-label="Toggle dark mode" title="Toggle theme">
+        <span class="theme-toggle-knob">
+          <span id="theme-icon-sun" class="material-symbols-outlined text-[12px] text-[#1a1a1a] leading-none">light_mode</span>
+          <span id="theme-icon-moon" class="material-symbols-outlined text-[12px] text-[#1a1a1a] leading-none hidden">dark_mode</span>
+        </span>
+      </button>
+
+      <a class="hidden md:inline-flex btn-brutal" href="#contact">Request a quote</a>
+
+      <!-- Mobile Menu Button -->
+      <button id="mobile-menu-btn" class="md:hidden text-on-surface p-2" aria-label="Open menu">
+        <span class="material-symbols-outlined">menu</span>
+      </button>
+    </div>
+  </div>
+
+  <!-- Mobile Menu -->
+  <div id="mobile-menu" class="hidden md:hidden px-5 pt-4 pb-2 flex flex-col gap-4 font-body-md font-medium border-t-2 border-outline-variant mt-4">
+    <a class="text-on-surface hover:text-lime transition-colors" href="#about">About us</a>
+    <a class="text-on-surface hover:text-lime transition-colors" href="#skills">Services</a>
+    <a class="text-on-surface hover:text-lime transition-colors" href="#projects">Use Cases</a>
+    <a class="text-on-surface hover:text-lime transition-colors" href="#education">Education</a>
+    <a class="btn-brutal text-center" href="#contact">Request a quote</a>
+  </div>
+</nav>
+
+<main class="flex-grow pt-16 pb-24">
+
+  <!-- Hero Section -->
+  <section class="px-5 md:px-margin-desktop max-w-container-max mx-auto mb-32 flex flex-col lg:flex-row items-center gap-12 lg:gap-24">
+    <div class="flex-1 space-y-8">
+      <h1 class="font-display-xl-mobile md:font-display-xl text-display-xl-mobile md:text-display-xl text-on-surface leading-tight">
+        Bridging the <br/>
+        digital landscape <br/>
+        for <span class="bg-lime text-[#1a1a1a] px-2 inline-block -rotate-2 rounded">Medicine</span>.
+      </h1>
+      <p class="font-body-lg text-body-lg text-on-surface-variant max-w-xl">
+        Anesthesia student at Addis Ababa University bridging healthcare and technology. Merging clinical precision with scalable software architecture to help businesses grow and succeed online.
+      </p>
+      <div class="flex flex-wrap gap-4 pt-4">
+        <a class="btn-brutal-primary" href="#contact">Book a consultation</a>
+      </div>
+    </div>
+    <div class="flex-1 relative w-full max-w-md lg:max-w-none flex justify-center">
+      <div class="relative w-full aspect-square max-w-[500px] rounded-full border-4 border-outline-variant p-8 flex items-center justify-center bg-surface-container-low overflow-hidden shadow-[8px_8px_0px_0px_var(--shadow-hero)]">
+        <img alt="Abdulfetah Kedir" class="w-full h-full object-cover rounded-full mix-blend-luminosity hover:mix-blend-normal transition-all duration-500" src="images/profile.jpg"/>
+        <div class="absolute top-1/4 right-1/4 w-12 h-12 bg-lime rounded-full flex items-center justify-center animate-bounce shadow-md">
+          <span class="material-symbols-outlined text-[#1a1a1a]">medical_services</span>
+        </div>
+        <div class="absolute bottom-1/4 left-1/4 w-10 h-10 bg-on-surface rounded-full flex items-center justify-center animate-pulse shadow-md">
+          <span class="material-symbols-outlined text-surface">code</span>
+        </div>
+        <div class="absolute top-10 left-1/2 w-8 h-8 bg-surface border-2 border-outline-variant rounded-full"></div>
+        <div class="absolute bottom-10 right-1/3 w-6 h-6 bg-lime rounded-full shadow-sm"></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Logo Cloud / Education -->
+  <section class="px-5 md:px-margin-desktop max-w-container-max mx-auto mb-32 border-y border-outline-variant py-10" id="education">
+    <div class="flex flex-wrap justify-between items-center gap-8 opacity-70 grayscale hover:grayscale-0 transition-all duration-300">
+      <div class="flex items-center gap-2 text-xl font-bold font-headline-md text-on-surface"><span class="material-symbols-outlined">school</span> Addis Ababa Univ.</div>
+      <div class="flex items-center gap-2 text-xl font-bold font-headline-md text-on-surface"><span class="material-symbols-outlined">local_hospital</span> Clinical Anesthesia</div>
+      <div class="flex items-center gap-2 text-xl font-bold font-headline-md text-on-surface"><span class="material-symbols-outlined">integration_instructions</span> React &amp; Next.js</div>
+      <div class="flex items-center gap-2 text-xl font-bold font-headline-md text-on-surface"><span class="material-symbols-outlined">database</span> Supabase</div>
+      <div class="flex items-center gap-2 text-xl font-bold font-headline-md text-on-surface"><span class="material-symbols-outlined">phone_iphone</span> Android Dev</div>
+    </div>
+  </section>
+
+  <!-- Skills / Services Section -->
+  <section class="px-5 md:px-margin-desktop max-w-container-max mx-auto mb-32" id="skills">
+    <div class="flex flex-col md:flex-row items-start md:items-center gap-8 mb-12">
+      <h2 class="font-headline-lg text-headline-lg font-bold bg-lime text-[#1a1a1a] px-4 py-1 rounded-md inline-block">Services</h2>
+      <p class="font-body-md text-body-md text-on-surface-variant max-w-2xl">
+        At the intersection of medicine and code, I offer a range of services to bridge clinical needs with robust software solutions. These services include:
+      </p>
+    </div>
+    <div class="grid grid-cols-1 md:grid-cols-2 gap-8">
+      <!-- Frontend -->
+      <div class="card-brutal card-brutal-hover p-10 flex flex-col justify-between h-[300px] relative overflow-hidden group bg-surface">
+        <div class="absolute inset-0 bg-surface-container-highest translate-y-full group-hover:translate-y-0 transition-transform duration-500 ease-in-out"></div>
+        <div class="relative z-10 flex flex-col h-full justify-between">
+          <div>
+            <h3 class="font-headline-md text-headline-md font-bold text-[#1a1a1a] mb-2 bg-lime inline-block px-3 py-1 rounded">Frontend</h3>
+            <h3 class="font-headline-md text-headline-md font-bold text-[#1a1a1a] bg-lime inline-block px-3 py-1 rounded">Development</h3>
+          </div>
+          <div class="flex items-center justify-between">
+            <a class="flex items-center gap-3 text-on-surface group-hover:text-lime font-medium transition-colors" href="#">
+              <span class="w-10 h-10 rounded-full bg-on-surface group-hover:bg-lime text-surface group-hover:text-[#1a1a1a] flex items-center justify-center transition-colors">
+                <span class="material-symbols-outlined text-sm transform -rotate-45">arrow_forward</span>
+              </span>
+              Learn more
+            </a>
+          </div>
+        </div>
+        <div class="absolute right-8 top-8 z-10 opacity-10 group-hover:opacity-100 transition-opacity">
+          <span class="material-symbols-outlined text-6xl text-on-surface">web</span>
+        </div>
+      </div>
+
+      <!-- Backend -->
+      <div class="card-brutal card-brutal-hover p-10 flex flex-col justify-between h-[300px] relative overflow-hidden group bg-lime">
+        <div class="absolute inset-0 bg-surface translate-y-full group-hover:translate-y-0 transition-transform duration-500 ease-in-out"></div>
+        <div class="relative z-10 flex flex-col h-full justify-between">
+          <div>
+            <h3 class="font-headline-md text-headline-md font-bold text-on-surface mb-2 bg-surface inline-block px-3 py-1 rounded">Backend &amp;</h3>
+            <h3 class="font-headline-md text-headline-md font-bold text-on-surface bg-surface inline-block px-3 py-1 rounded">Database</h3>
+          </div>
+          <div class="flex items-center justify-between">
+            <a class="flex items-center gap-3 text-[#1a1a1a] group-hover:text-lime font-medium transition-colors" href="#">
+              <span class="w-10 h-10 rounded-full bg-[#1a1a1a] group-hover:bg-lime text-surface flex items-center justify-center transition-colors">
+                <span class="material-symbols-outlined text-sm transform -rotate-45">arrow_forward</span>
+              </span>
+              Learn more
+            </a>
+          </div>
+        </div>
+        <div class="absolute right-8 top-8 z-10 opacity-20">
+          <span class="material-symbols-outlined text-6xl text-[#1a1a1a]">dns</span>
+        </div>
+      </div>
+
+      <!-- Mobile -->
+      <div class="card-brutal card-brutal-hover p-10 flex flex-col justify-between h-[300px] relative overflow-hidden group bg-on-surface text-surface">
+        <div class="absolute inset-0 bg-surface translate-y-full group-hover:translate-y-0 transition-transform duration-500 ease-in-out"></div>
+        <div class="relative z-10 flex flex-col h-full justify-between">
+          <div>
+            <h3 class="font-headline-md text-headline-md font-bold text-[#1a1a1a] mb-2 bg-lime inline-block px-3 py-1 rounded">Mobile App</h3>
+            <h3 class="font-headline-md text-headline-md font-bold text-[#1a1a1a] bg-lime inline-block px-3 py-1 rounded">Development</h3>
+          </div>
+          <div class="flex items-center justify-between">
+            <a class="flex items-center gap-3 text-surface group-hover:text-lime font-medium transition-colors" href="#">
+              <span class="w-10 h-10 rounded-full bg-surface group-hover:bg-lime text-on-surface flex items-center justify-center transition-colors">
+                <span class="material-symbols-outlined text-sm transform -rotate-45">arrow_forward</span>
+              </span>
+              Learn more
+            </a>
+          </div>
+        </div>
+        <div class="absolute right-8 top-8 z-10 opacity-20">
+          <span class="material-symbols-outlined text-6xl text-surface">smartphone</span>
+        </div>
+      </div>
+
+      <!-- Clinical -->
+      <div class="card-brutal card-brutal-hover p-10 flex flex-col justify-between h-[300px] relative overflow-hidden group bg-surface">
+        <div class="absolute inset-0 bg-surface-container-highest translate-y-full group-hover:translate-y-0 transition-transform duration-500 ease-in-out"></div>
+        <div class="relative z-10 flex flex-col h-full justify-between">
+          <div>
+            <h3 class="font-headline-md text-headline-md font-bold text-[#1a1a1a] mb-2 bg-lime inline-block px-3 py-1 rounded">Clinical</h3>
+            <h3 class="font-headline-md text-headline-md font-bold text-[#1a1a1a] bg-lime inline-block px-3 py-1 rounded">Integration</h3>
+          </div>
+          <div class="flex items-center justify-between">
+            <a class="flex items-center gap-3 text-on-surface group-hover:text-lime font-medium transition-colors" href="#">
+              <span class="w-10 h-10 rounded-full bg-on-surface group-hover:bg-lime text-surface group-hover:text-[#1a1a1a] flex items-center justify-center transition-colors">
+                <span class="material-symbols-outlined text-sm transform -rotate-45">arrow_forward</span>
+              </span>
+              Learn more
+            </a>
+          </div>
+        </div>
+        <div class="absolute right-8 top-8 z-10 opacity-10 group-hover:opacity-100 transition-opacity">
+          <span class="material-symbols-outlined text-6xl text-on-surface">ecg</span>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Use Cases / Projects Section -->
+  <section class="px-5 md:px-margin-desktop max-w-container-max mx-auto mb-32 bg-surface-container-low rounded-3xl p-8 md:p-16 border-2 border-outline-variant shadow-sm" id="projects">
+    <div class="flex flex-col md:flex-row items-start md:items-center gap-8 mb-12">
+      <h2 class="font-headline-lg text-headline-lg font-bold bg-lime text-[#1a1a1a] px-4 py-1 rounded-md inline-block">Use Cases</h2>
+      <p class="font-body-md text-body-md text-on-surface-variant max-w-2xl">
+        Real-world applications bridging clinical workflows and technical solutions. Examples of my proven digital healthcare tools.
+      </p>
+    </div>
+
+    <div class="space-y-12">
+      <!-- Anesthesia Student Portal -->
+      <div class="bg-surface rounded-2xl border-2 border-outline-variant overflow-hidden flex flex-col shadow-sm hover:shadow-md transition-shadow">
+        <div class="w-full bg-surface-container-highest p-4 flex items-center justify-center">
+          <div class="card-brutal overflow-hidden w-full">
+            <img alt="Anesthesia Student Portal Hero" class="w-full h-auto object-cover grayscale hover:grayscale-0 transition-all duration-500" src="images/anesthesia-hero.jpg"/>
+          </div>
+        </div>
+        <div class="p-10 flex flex-col">
+          <div class="mb-8">
+            <span class="text-lime font-bold text-sm tracking-widest uppercase mb-2 block drop-shadow-sm">Featured Platform</span>
+            <h3 class="font-headline-md text-headline-md font-bold text-on-surface mb-4">Anesthesia Student Portal</h3>
+            <p class="font-body-md text-body-md text-on-surface-variant max-w-3xl">
+              The official study hub for anesthesia students at Addis Ababa University. This comprehensive platform bridges clinical education and technology, covering Year 2 through Internship with integrated AI tutors for every course, module codes, and ECTS tracking.
+            </p>
+          </div>
+          <div class="grid grid-cols-1 md:grid-cols-2 gap-8">
+            <div class="space-y-4">
+              <div class="card-brutal overflow-hidden">
+                <img alt="Curriculum Overview" class="w-full h-auto object-cover grayscale hover:grayscale-0 transition-all duration-500" src="images/anesthesia-curriculum.jpg"/>
+              </div>
+              <h4 class="font-bold text-on-surface">Curriculum &amp; ECTS Tracking</h4>
+              <p class="text-sm text-on-surface-variant">A centralized dashboard for tracking academic progress across all years of study.</p>
+            </div>
+            <div class="space-y-4">
+              <div class="card-brutal overflow-hidden">
+                <img alt="Guidebooks &amp; AI Tutors" class="w-full h-auto object-cover grayscale hover:grayscale-0 transition-all duration-500" src="images/anesthesia-guidebooks.jpg"/>
+              </div>
+              <h4 class="font-bold text-on-surface">Digital Guidebooks &amp; AI Tutors</h4>
+              <p class="text-sm text-on-surface-variant">Instant access to core anesthesia texts with integrated AI assistance for clinical queries.</p>
+            </div>
+          </div>
+          <div class="mt-8 flex flex-wrap gap-4">
+            <span class="px-3 py-1 bg-surface-container-highest rounded-full text-xs font-medium text-on-surface-variant">React &amp; Next.js</span>
+            <span class="px-3 py-1 bg-surface-container-highest rounded-full text-xs font-medium text-on-surface-variant">Supabase</span>
+            <span class="px-3 py-1 bg-surface-container-highest rounded-full text-xs font-medium text-on-surface-variant">AI Integration</span>
+          </div>
+        </div>
+      </div>
+
+      <!-- CPVS -->
+      <div class="bg-surface rounded-2xl border-2 border-outline-variant overflow-hidden flex flex-col shadow-sm hover:shadow-md transition-shadow">
+        <div class="w-full bg-surface-container-highest p-4 flex items-center justify-center">
+          <div class="card-brutal overflow-hidden w-full">
+            <img alt="CPVS Dashboard Preview" class="w-full h-auto object-cover grayscale hover:grayscale-0 transition-all duration-500" src="images/cpvs-hero.jpg"/>
+          </div>
+        </div>
+        <div class="p-10 flex flex-col">
+          <div class="mb-8">
+            <span class="text-lime font-bold text-sm tracking-widest uppercase mb-2 block drop-shadow-sm">Clinical Integration</span>
+            <h3 class="font-headline-md text-headline-md font-bold text-on-surface mb-4">Clinical Practice Verification System (CPVS)</h3>
+            <p class="font-body-md text-body-md text-on-surface-variant max-w-3xl">
+              A secure, real-time clinical attendance platform transforming clinical education. Designed to verify hospital placements, manage student rotations, and track practice hours accurately.
+            </p>
+          </div>
+          <div class="grid grid-cols-1 md:grid-cols-2 gap-8">
+            <div class="space-y-4">
+              <div class="card-brutal overflow-hidden">
+                <img alt="Coordinator Overview" class="w-full h-auto object-cover grayscale hover:grayscale-0 transition-all duration-500" src="images/cpvs-overview.jpg"/>
+              </div>
+              <h4 class="font-bold text-on-surface">Coordinator Overview</h4>
+              <p class="text-sm text-on-surface-variant">Comprehensive dashboard for managing student check-ins and clinical activities.</p>
+            </div>
+            <div class="space-y-4">
+              <div class="card-brutal overflow-hidden">
+                <img alt="Real-Time Tracking" class="w-full h-auto object-cover grayscale hover:grayscale-0 transition-all duration-500" src="images/cpvs-tracking.jpg"/>
+              </div>
+              <h4 class="font-bold text-on-surface">Real-Time Tracking</h4>
+              <p class="text-sm text-on-surface-variant">Accurate monitoring of student attendance across multiple hospital locations.</p>
+            </div>
+            <div class="space-y-4">
+              <div class="card-brutal overflow-hidden">
+                <img alt="Attendance Management" class="w-full h-auto object-cover grayscale hover:grayscale-0 transition-all duration-500" src="images/cpvs-attendance.jpg"/>
+              </div>
+              <h4 class="font-bold text-on-surface">Attendance Management</h4>
+              <p class="text-sm text-on-surface-variant">Detailed view and correction capabilities for attendance records.</p>
+            </div>
+            <div class="space-y-4">
+              <div class="card-brutal overflow-hidden">
+                <img alt="Exception Handling" class="w-full h-auto object-cover grayscale hover:grayscale-0 transition-all duration-500" src="images/cpvs-exceptions.jpg"/>
+              </div>
+              <h4 class="font-bold text-on-surface">Exception Handling</h4>
+              <p class="text-sm text-on-surface-variant">Streamlined workflow for managing holidays, absences, and makeup days.</p>
+            </div>
+          </div>
+          <div class="mt-8 flex flex-wrap gap-4">
+            <span class="px-3 py-1 bg-surface-container-highest rounded-full text-xs font-medium text-on-surface-variant">Next.js</span>
+            <span class="px-3 py-1 bg-surface-container-highest rounded-full text-xs font-medium text-on-surface-variant">Tailwind CSS</span>
+            <span class="px-3 py-1 bg-surface-container-highest rounded-full text-xs font-medium text-on-surface-variant">Real-time Data</span>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- About Section -->
+  <section class="px-5 md:px-margin-desktop max-w-container-max mx-auto mb-32" id="about">
+    <div class="flex flex-col md:flex-row items-start md:items-center gap-8 mb-12">
+      <h2 class="font-headline-lg text-headline-lg font-bold bg-lime text-[#1a1a1a] px-4 py-1 rounded-md inline-block">About Me</h2>
+      <p class="font-body-md text-body-md text-on-surface-variant max-w-2xl">
+        I am an Anesthesia student at Addis Ababa University bridging healthcare and technology. My journey is defined by the unique intersection of clinical practice and digital innovation.
+      </p>
+    </div>
+    <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6">
+      <div class="card-brutal p-8 bg-surface">
+        <h3 class="font-headline-md text-headline-md font-bold mb-4 flex items-center gap-4 text-on-surface">
+          <span class="w-12 h-12 bg-lime text-[#1a1a1a] rounded-full flex items-center justify-center font-bold">M</span> Mission
+        </h3>
+        <p class="font-body-md text-body-md text-on-surface-variant">To develop intuitive, scalable, and secure healthcare software that bridges the gap between clinical needs and technological capabilities.</p>
+      </div>
+      <div class="card-brutal p-8 bg-surface">
+        <h3 class="font-headline-md text-headline-md font-bold mb-4 flex items-center gap-4 text-on-surface">
+          <span class="w-12 h-12 bg-lime text-[#1a1a1a] rounded-full flex items-center justify-center font-bold">V</span> Vision
+        </h3>
+        <p class="font-body-md text-body-md text-on-surface-variant">A future where technology seamlessly integrates into every aspect of medical practice, improving outcomes and accessibility worldwide.</p>
+      </div>
+      <div class="card-brutal p-8 border-lime shadow-[8px_8px_0px_0px_rgba(177,255,51,1)] bg-surface">
+        <h3 class="font-headline-md text-headline-md font-bold mb-4 flex items-center gap-4 text-on-surface">
+          <span class="w-12 h-12 bg-on-surface text-surface rounded-full flex items-center justify-center font-bold">R</span> Research
+        </h3>
+        <p class="font-body-md text-body-md text-on-surface-variant">Focuses on perioperative care and digital health interventions. "Incidence and Risk Factors of Hypotension After Spinal Anesthesia During Cesarean Section"</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- Contact Section -->
+  <section class="px-5 md:px-margin-desktop max-w-container-max mx-auto mb-32 bg-surface-container-low rounded-3xl p-8 md:p-16 border-2 border-outline-variant relative overflow-hidden shadow-sm" id="contact">
+    <div class="absolute -right-20 -top-20 w-64 h-64 bg-lime/20 rounded-full blur-[80px] pointer-events-none"></div>
+    <div class="flex flex-col md:flex-row justify-between items-center gap-12 relative z-10">
+      <div class="md:w-1/2 space-y-6 text-center md:text-left">
+        <h2 class="font-headline-lg text-headline-lg font-bold text-on-surface">Let's make things happen</h2>
+        <p class="font-body-md text-body-md text-on-surface-variant max-w-md">
+          Contact me today to learn more about how my digital healthcare services can help your clinical workflows grow and succeed online.
+        </p>
+        <a class="btn-brutal-primary inline-flex mt-4" href="mailto:abdulfetahkedir6@gmail.com">Get your free proposal</a>
+      </div>
+      <div class="md:w-1/2 relative flex justify-center">
+        <div class="relative w-64 h-64">
+          <div class="absolute inset-0 border-4 border-outline-variant rounded-full animate-spin" style="animation-duration: 10s;"></div>
+          <div class="absolute inset-4 border-4 border-dashed border-outline-variant rounded-full animate-spin" style="animation-duration: 15s; animation-direction: reverse;"></div>
+          <div class="absolute inset-0 flex items-center justify-center">
+            <div class="w-24 h-24 bg-on-surface rounded-full flex items-center justify-center shadow-[0_0_30px_rgba(177,255,51,0.3)]">
+              <div class="w-8 h-12 bg-surface rounded-full flex justify-around items-center px-1">
+                <div class="w-2 h-4 bg-lime rounded-full animate-pulse"></div>
+                <div class="w-2 h-4 bg-lime rounded-full animate-pulse" style="animation-delay: 0.5s;"></div>
+              </div>
+            </div>
+          </div>
+          <div class="absolute top-0 right-0 w-12 h-12 text-lime transform rotate-12">
+            <svg viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><path d="M12 2L15 9L22 12L15 15L12 22L9 15L2 12L9 9L12 2Z" fill="currentColor"></path></svg>
+          </div>
+          <div class="absolute bottom-0 left-0 w-16 h-16 text-outline-variant transform -rotate-12 opacity-80">
+            <svg viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><path d="M12 2L15 9L22 12L15 15L12 22L9 15L2 12L9 9L12 2Z" fill="currentColor"></path></svg>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<!-- Footer -->
+<footer class="w-full py-12 bg-surface-container-high rounded-t-[3rem] text-on-surface mt-auto px-5 md:px-margin-desktop border-t border-outline-variant">
+  <div class="max-w-container-max mx-auto">
+    <div class="flex flex-col md:flex-row justify-between items-center gap-6 mb-12">
+      <a class="font-headline-md text-headline-md font-bold tracking-tight text-on-surface hover:text-lime transition-colors flex items-center gap-2" href="#">
+        <span class="material-symbols-outlined text-lime">code</span>
+        Abdulfetah
+      </a>
+      <div class="flex gap-6 font-body-md font-medium">
+        <a class="hover:text-accent-text transition-colors" href="#about">About me</a>
+        <a class="hover:text-accent-text transition-colors" href="#skills">Services</a>
+        <a class="hover:text-accent-text transition-colors" href="#projects">Use Cases</a>
+        <a class="hover:text-accent-text transition-colors" href="#education">Education</a>
+      </div>
+      <div class="flex gap-4">
+        <a class="w-10 h-10 bg-on-surface text-surface rounded-full flex items-center justify-center hover:bg-lime hover:text-[#1a1a1a] transition-colors" href="mailto:abdulfetahkedir6@gmail.com" aria-label="Email">
+          <span class="material-symbols-outlined text-sm">mail</span>
+        </a>
+        <a class="w-10 h-10 bg-on-surface text-surface rounded-full flex items-center justify-center hover:bg-lime hover:text-[#1a1a1a] transition-colors" href="https://github.com/Feta121/" target="_blank" rel="noopener noreferrer" aria-label="GitHub">
+          <span class="material-symbols-outlined text-sm">code</span>
+        </a>
+        <a class="w-10 h-10 bg-on-surface text-surface rounded-full flex items-center justify-center hover:bg-lime hover:text-[#1a1a1a] transition-colors" href="https://www.linkedin.com/in/abdulfetah-kedir-9474a4368" target="_blank" rel="noopener noreferrer" aria-label="LinkedIn">
+          <span class="material-symbols-outlined text-sm">work</span>
+        </a>
+        <a class="w-10 h-10 bg-on-surface text-surface rounded-full flex items-center justify-center hover:bg-lime hover:text-[#1a1a1a] transition-colors" href="https://t.me/imnot_feta" target="_blank" rel="noopener noreferrer" aria-label="Telegram">
+          <svg class="w-4 h-4" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg"><path d="M21.05 3.35 2.98 10.36c-1.24.5-1.23 1.19-.23 1.5l4.63 1.45 1.79 5.5c.22.6.11.85.75.85.5 0 .72-.23 1-.5l2.4-2.33 4.7 3.47c.87.48 1.5.23 1.72-.8l3.11-14.66c.32-1.28-.48-1.85-1.8-1.49Zm-11.4 10.02-1.4-4.53 9.6-6.05c.46-.28.9-.13.55.18l-8.75 10.4Z" fill="currentColor"/></svg>
+        </a>
+      </div>
+    </div>
+    <div class="border-t border-outline-variant pt-8 flex flex-col md:flex-row justify-between items-center gap-4 text-sm text-on-surface-variant">
+      <p>© 2024 Abdulfetah Kedir. Built at the intersection of Anesthesia &amp; Code.</p>
+      <div class="flex gap-6">
+        <a class="hover:text-accent-text transition-colors" href="#">Privacy Policy</a>
+        <a class="hover:text-accent-text transition-colors" href="#">Terms of Service</a>
+      </div>
+    </div>
+  </div>
+</footer>
+
+<script src="script.js"></script>
+</body>
+</html>

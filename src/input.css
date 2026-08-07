@@ -1,0 +1,98 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  :root {
+    /* ---- Light theme tokens (default) ---- */
+    --background: #f9f9ff;
+    --surface: #ffffff;
+    --surface-dim: #f0f0f5;
+    --surface-bright: #ffffff;
+    --surface-container-lowest: #ffffff;
+    --surface-container-low: #f9f9ff;
+    --surface-container: #f0f0f5;
+    --surface-container-high: #e5e5eb;
+    --surface-container-highest: #dcdce2;
+    --on-background: #1a1a1a;
+    --on-surface: #1a1a1a;
+    --on-surface-variant: #4a4a4a;
+    --outline: #d4d4d4;
+    --outline-variant: #e5e5e5;
+    --inverse-surface: #1a1a1a;
+    --inverse-on-surface: #ffffff;
+    --error: #ffb4ab;
+    --on-error: #690005;
+    --accent-text: #7ca81b;
+    --shadow-hard: rgba(26, 26, 26, 1);
+    --shadow-hero: rgba(26, 26, 26, 0.1);
+  }
+
+  html.dark {
+    /* ---- Dark theme tokens ---- */
+    --background: #111317;
+    --surface: #111317;
+    --surface-dim: #111317;
+    --surface-bright: #37393e;
+    --surface-container-lowest: #0c0e12;
+    --surface-container-low: #1a1c20;
+    --surface-container: #1e2024;
+    --surface-container-high: #282a2e;
+    --surface-container-highest: #333539;
+    --on-background: #e2e2e8;
+    --on-surface: #e2e2e8;
+    --on-surface-variant: #c7c4d7;
+    --outline: #918fa0;
+    --outline-variant: #464554;
+    --inverse-surface: #e2e2e8;
+    --inverse-on-surface: #2f3035;
+    --error: #ffb4ab;
+    --on-error: #690005;
+    --accent-text: #b1ff33;
+    --shadow-hard: rgba(0, 0, 0, 1);
+    --shadow-hero: rgba(0, 0, 0, 0.5);
+  }
+
+  body {
+    font-family: "Geist", sans-serif;
+  }
+
+  .material-symbols-outlined {
+    font-variation-settings: "FILL" 0, "wght" 500, "GRAD" 0, "opsz" 24;
+  }
+}
+
+@layer utilities {
+  .card-brutal {
+    @apply bg-surface border-2 border-outline-variant rounded-2xl shadow-[8px_8px_0px_0px_var(--shadow-hard)] transition-all duration-300;
+  }
+  .card-brutal-hover {
+    @apply hover:-translate-y-1 hover:-translate-x-1 hover:shadow-[12px_12px_0px_0px_rgba(177,255,51,1)] hover:border-[#B1FF33];
+  }
+  .btn-brutal {
+    @apply bg-background text-on-background border-2 border-outline-variant rounded-full font-body-md font-semibold px-6 py-3 transition-all duration-300 shadow-[4px_4px_0px_0px_var(--shadow-hard)] hover:shadow-[6px_6px_0px_0px_rgba(177,255,51,1)] hover:-translate-y-0.5 hover:-translate-x-0.5 hover:border-[#B1FF33];
+  }
+  .btn-brutal-primary {
+    @apply bg-[#B1FF33] text-[#1a1a1a] border-2 border-[#B1FF33] rounded-full font-body-md font-semibold px-6 py-3 transition-all duration-300 shadow-[4px_4px_0px_0px_rgba(177,255,51,0.5)] hover:shadow-[6px_6px_0px_0px_rgba(177,255,51,0.8)] hover:-translate-y-0.5 hover:-translate-x-0.5;
+  }
+  .bg-lime {
+    background-color: #b1ff33;
+  }
+  .text-lime {
+    color: #b1ff33;
+  }
+  .border-lime {
+    border-color: #b1ff33;
+  }
+
+  /* Theme toggle switch */
+  .theme-toggle {
+    @apply relative inline-flex items-center w-14 h-8 rounded-full border-2 border-outline-variant bg-surface-container transition-colors duration-300 cursor-pointer shrink-0;
+  }
+  .theme-toggle-knob {
+    @apply absolute top-1/2 -translate-y-1/2 left-1 w-5 h-5 rounded-full bg-lime shadow-[2px_2px_0px_0px_var(--shadow-hard)] flex items-center justify-center transition-all duration-300;
+  }
+  html.dark .theme-toggle-knob {
+    transform: translate(24px, -50%);
+  }
+}

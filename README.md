@@ -8,14 +8,35 @@ the exact token values from your light-theme and dark-theme Stitch files).
 ## What's inside
 
 ```
-index.html          The whole page (nav, hero, services, use cases, about, contact, footer)
-script.js            Theme toggle + mobile menu logic
+index.html           Homepage (nav, hero, services, use cases, about, contact, footer, Privacy Policy modal)
+privacy-policy.html   Standalone Privacy Policy page (same design system, for direct links / SEO)
+vercel.json           Enables clean URLs so /privacy-policy works without the .html extension
+script.js             Theme toggle, mobile menu, and Privacy Policy modal logic
 src/input.css        Tailwind source (design tokens, custom utility classes)
 tailwind.config.js   Tailwind config (colors, spacing, type scale — pulled from your Stitch export)
-dist/output.css      Compiled, minified CSS — this is what index.html actually loads
+dist/output.css      Compiled, minified CSS — this is what the HTML files actually load
 images/              Your project screenshots + profile photo, pulled from the Stitch export and optimized
 package.json         npm scripts for rebuilding the CSS
 ```
+
+## Privacy Policy: modal + standalone page
+
+Clicking "Privacy Policy" in the footer of the homepage opens it as a pop-up
+card (matching the site's card-brutal style, with an entrance animation,
+full keyboard support — Escape to close, Tab is trapped inside while open —
+and it respects whichever theme is active).
+
+If someone opens `/privacy-policy` directly (a shared link, a search result,
+a new tab), they land on `privacy-policy.html` instead — a full page with the
+same content, styled identically, with its own SEO metadata (title,
+description, canonical URL). This only works as a clean URL (no `.html`) once
+deployed to Vercel, because `vercel.json` sets `"cleanUrls": true`. Locally,
+open `privacy-policy.html` directly.
+
+**Before you redeploy:** open `privacy-policy.html` and replace the
+`https://portfolio-feta121.vercel.app/privacy-policy` placeholder in the
+`canonical` and `og:url` meta tags with your actual deployed domain.
+
 
 ## Running it locally
 

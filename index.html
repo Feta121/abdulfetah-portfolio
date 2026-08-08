@@ -39,7 +39,7 @@
 
     <!-- Desktop Navigation -->
     <div class="hidden md:flex items-center gap-8 font-body-md font-medium">
-      <a class="text-on-surface hover:text-lime transition-colors" href="#about">About me</a>
+      <a class="text-on-surface hover:text-lime transition-colors" href="#about">About us</a>
       <a class="text-on-surface hover:text-lime transition-colors" href="#skills">Services</a>
       <a class="text-on-surface hover:text-lime transition-colors" href="#projects">Use Cases</a>
       <a class="text-on-surface hover:text-lime transition-colors" href="#education">Education</a>
@@ -394,7 +394,7 @@
         Abdulfetah
       </a>
       <div class="flex gap-6 font-body-md font-medium">
-        <a class="hover:text-accent-text transition-colors" href="#about">About me</a>
+        <a class="hover:text-accent-text transition-colors" href="#about">About us</a>
         <a class="hover:text-accent-text transition-colors" href="#skills">Services</a>
         <a class="hover:text-accent-text transition-colors" href="#projects">Use Cases</a>
         <a class="hover:text-accent-text transition-colors" href="#education">Education</a>
@@ -417,12 +417,134 @@
     <div class="border-t border-outline-variant pt-8 flex flex-col md:flex-row justify-between items-center gap-4 text-sm text-on-surface-variant">
       <p>© 2026 Abdulfetah Kedir. Built at the intersection of Anesthesia &amp; Code.</p>
       <div class="flex gap-6">
-        <a class="hover:text-accent-text transition-colors" href="#">Privacy Policy</a>
+        <a class="hover:text-accent-text transition-colors" id="privacy-policy-link" href="/privacy-policy">Privacy Policy</a>
         <a class="hover:text-accent-text transition-colors" href="#">Terms of Service</a>
       </div>
     </div>
   </div>
 </footer>
+
+<!-- Privacy Policy Modal -->
+<div id="privacy-modal" class="fixed inset-0 z-[100] hidden items-center justify-center p-4 md:p-8" role="dialog" aria-modal="true" aria-labelledby="privacy-modal-title">
+  <div id="privacy-modal-backdrop" class="absolute inset-0 bg-[#1a1a1a]/70 backdrop-blur-sm"></div>
+
+  <div id="privacy-modal-panel" class="relative bg-surface border-2 border-outline-variant rounded-2xl md:rounded-3xl shadow-[8px_8px_0px_0px_var(--shadow-hard)] w-full max-w-2xl max-h-[85vh] flex flex-col overflow-hidden">
+
+    <!-- Modal header -->
+    <div class="flex items-start justify-between gap-4 px-6 md:px-10 pt-8 pb-6 border-b border-outline-variant shrink-0">
+      <div>
+        <span class="text-lime font-bold text-xs tracking-widest uppercase mb-2 block">Legal</span>
+        <h2 id="privacy-modal-title" class="font-headline-md text-headline-md font-bold text-on-surface">Privacy Policy</h2>
+        <p class="text-sm text-on-surface-variant mt-1">Last updated: August 8, 2026</p>
+      </div>
+      <button id="privacy-modal-close" type="button" aria-label="Close privacy policy" class="w-10 h-10 shrink-0 rounded-full bg-on-surface text-surface flex items-center justify-center hover:bg-lime hover:text-[#1a1a1a] transition-colors">
+        <span class="material-symbols-outlined text-lg">close</span>
+      </button>
+    </div>
+
+    <!-- Modal scrollable body -->
+    <div class="overflow-y-auto px-6 md:px-10 py-8 font-body-md text-body-md">
+      <p class="text-on-surface-variant mb-2">Welcome to the personal portfolio website of Abdulfetah Kedir.</p>
+      <p class="text-on-surface-variant">
+        I respect your privacy and aim to keep the information you provide through this website secure and transparent. This Privacy Policy explains what information may be collected when you use this website and how it may be used.
+      </p>
+
+      <div class="policy-section mt-8 pt-8 border-t border-outline-variant">
+        <div class="flex items-center gap-3 mb-3">
+          <span class="policy-num">1</span>
+          <h3 class="font-headline-md text-lg font-bold text-on-surface">Information I Collect</h3>
+        </div>
+        <p class="text-on-surface-variant mb-3">This website may collect information that you voluntarily provide, such as:</p>
+        <ul class="policy-list space-y-2 mb-3">
+          <li>Your name</li>
+          <li>Email address</li>
+          <li>Messages or other information submitted through the contact form</li>
+        </ul>
+        <p class="text-on-surface-variant">The website may also automatically receive limited technical information, such as browser type, device type, approximate location, and pages visited, if analytics or similar services are enabled.</p>
+      </div>
+
+      <div class="policy-section">
+        <div class="flex items-center gap-3 mb-3">
+          <span class="policy-num">2</span>
+          <h3 class="font-headline-md text-lg font-bold text-on-surface">How Your Information Is Used</h3>
+        </div>
+        <p class="text-on-surface-variant mb-3">Information you voluntarily provide may be used to:</p>
+        <ul class="policy-list space-y-2 mb-3">
+          <li>Respond to messages or inquiries</li>
+          <li>Communicate regarding projects or collaboration</li>
+          <li>Improve the website and user experience</li>
+          <li>Maintain website security and functionality</li>
+        </ul>
+        <p class="text-on-surface-variant">Information will not be sold or intentionally used for unrelated marketing purposes.</p>
+      </div>
+
+      <div class="policy-section">
+        <div class="flex items-center gap-3 mb-3">
+          <span class="policy-num">3</span>
+          <h3 class="font-headline-md text-lg font-bold text-on-surface">Third-Party Services</h3>
+        </div>
+        <p class="text-on-surface-variant mb-3">This website may use third-party services for hosting, analytics, embedded content, or other functionality.</p>
+        <p class="text-on-surface-variant">External links such as GitHub, LinkedIn, and Telegram may be provided. Once a visitor leaves this website, the privacy policies and terms of those external services apply.</p>
+      </div>
+
+      <div class="policy-section">
+        <div class="flex items-center gap-3 mb-3">
+          <span class="policy-num">4</span>
+          <h3 class="font-headline-md text-lg font-bold text-on-surface">Data Retention</h3>
+        </div>
+        <p class="text-on-surface-variant">Information submitted through the website will only be retained for as long as reasonably necessary to respond to an inquiry, maintain communication, or fulfill the purpose for which it was provided.</p>
+      </div>
+
+      <div class="policy-section">
+        <div class="flex items-center gap-3 mb-3">
+          <span class="policy-num">5</span>
+          <h3 class="font-headline-md text-lg font-bold text-on-surface">Data Security</h3>
+        </div>
+        <p class="text-on-surface-variant">Reasonable measures are taken to protect information submitted through this website. However, no method of internet transmission or electronic storage can be guaranteed to be completely secure.</p>
+      </div>
+
+      <div class="policy-section">
+        <div class="flex items-center gap-3 mb-3">
+          <span class="policy-num">6</span>
+          <h3 class="font-headline-md text-lg font-bold text-on-surface">Your Choices</h3>
+        </div>
+        <p class="text-on-surface-variant mb-3">Visitors may choose not to provide personal information. However, certain features, such as the contact form, may require basic information such as a name and email address.</p>
+        <p class="text-on-surface-variant">Requests regarding removal of previously submitted information can be sent to: <a class="text-accent-text hover:underline font-medium" href="mailto:abdulfetahkedir6@gmail.com">abdulfetahkedir6@gmail.com</a></p>
+      </div>
+
+      <div class="policy-section">
+        <div class="flex items-center gap-3 mb-3">
+          <span class="policy-num">7</span>
+          <h3 class="font-headline-md text-lg font-bold text-on-surface">External Links</h3>
+        </div>
+        <p class="text-on-surface-variant">This portfolio contains links to external websites and services. I am not responsible for the privacy practices, content, or security of external websites.</p>
+      </div>
+
+      <div class="policy-section">
+        <div class="flex items-center gap-3 mb-3">
+          <span class="policy-num">8</span>
+          <h3 class="font-headline-md text-lg font-bold text-on-surface">Changes to This Privacy Policy</h3>
+        </div>
+        <p class="text-on-surface-variant">This Privacy Policy may be updated when the website's functionality or data practices change. Updates will be reflected on this page with a revised "Last updated" date.</p>
+      </div>
+
+      <div class="policy-section">
+        <div class="flex items-center gap-3 mb-3">
+          <span class="policy-num">9</span>
+          <h3 class="font-headline-md text-lg font-bold text-on-surface">Contact</h3>
+        </div>
+        <p class="text-on-surface-variant font-semibold text-on-surface">Abdulfetah Kedir</p>
+        <p class="text-on-surface-variant">Addis Ababa, Ethiopia</p>
+        <p><a class="text-accent-text hover:underline font-medium" href="mailto:abdulfetahkedir6@gmail.com">abdulfetahkedir6@gmail.com</a></p>
+      </div>
+    </div>
+
+    <!-- Modal footer -->
+    <div class="px-6 md:px-10 py-5 border-t border-outline-variant flex justify-end shrink-0 bg-surface-container-low">
+      <button id="privacy-modal-close-btn" type="button" class="btn-brutal">Close</button>
+    </div>
+  </div>
+</div>
 
 <script src="script.js"></script>
 </body>

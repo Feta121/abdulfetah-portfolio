@@ -47,3 +47,73 @@
     });
   });
 })();
+
+// ---- Privacy Policy modal ----
+(function () {
+  const modal = document.getElementById('privacy-modal');
+  if (!modal) return; // page has no modal (e.g. standalone privacy-policy.html)
+
+  const backdrop = document.getElementById('privacy-modal-backdrop');
+  const panel = document.getElementById('privacy-modal-panel');
+  const closeBtn = document.getElementById('privacy-modal-close');
+  const closeFooterBtn = document.getElementById('privacy-modal-close-btn');
+  const openLinks = document.querySelectorAll('a[href="/privacy-policy"], a[href="privacy-policy.html"]');
+
+  let lastFocused = null;
+
+  function getFocusable() {
+    return panel.querySelectorAll(
+      'a[href], button:not([disabled]), textarea, input, select, [tabindex]:not([tabindex="-1"])'
+    );
+  }
+
+  function openModal(e) {
+    if (e) e.preventDefault();
+    lastFocused = document.activeElement;
+    modal.classList.remove('hidden');
+    modal.classList.add('flex');
+    backdrop.classList.remove('animate-modal-backdrop');
+    panel.classList.remove('animate-modal-panel');
+    // restart animation on repeat opens
+    void backdrop.offsetWidth;
+    backdrop.classList.add('animate-modal-backdrop');
+    panel.classList.add('animate-modal-panel');
+    document.body.style.overflow = 'hidden';
+    const focusables = getFocusable();
+    if (focusables.length) focusables[0].focus();
+    document.addEventListener('keydown', onKeydown);
+  }
+
+  function closeModal() {
+    modal.classList.add('hidden');
+    modal.classList.remove('flex');
+    document.body.style.overflow = '';
+    document.removeEventListener('keydown', onKeydown);
+    if (lastFocused && typeof lastFocused.focus === 'function') lastFocused.focus();
+  }
+
+  function onKeydown(e) {
+    if (e.key === 'Escape') {
+      closeModal();
+      return;
+    }
+    if (e.key === 'Tab') {
+      const focusables = Array.from(getFocusable());
+      if (!focusables.length) return;
+      const first = focusables[0];
+      const last = focusables[focusables.length - 1];
+      if (e.shiftKey && document.activeElement === first) {
+        e.preventDefault();
+        last.focus();
+      } else if (!e.shiftKey && document.activeElement === last) {
+        e.preventDefault();
+        first.focus();
+      }
+    }
+  }
+
+  openLinks.forEach((link) => link.addEventListener('click', openModal));
+  closeBtn.addEventListener('click', closeModal);
+  closeFooterBtn.addEventListener('click', closeModal);
+  backdrop.addEventListener('click', closeModal);
+})();

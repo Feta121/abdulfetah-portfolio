@@ -101,7 +101,7 @@ deploy time since `dist/output.css` is already compiled.
 
 - **Nav copy**: "About us" → "About me" everywhere (nav, mobile menu, footer)
 - **Theme toggle fix**: the knob now actually slides (28px) when you switch themes — an earlier edit had silently dropped the CSS rule that moved it, so the colors changed but the switch looked frozen. Fixed by using Tailwind's `dark:` variant directly instead of a hand-written override, which is also more robust against this class of bug.
-- **New Education section** (`#education`): a premium glassmorphism timeline with two entries — Holy Angels School (earlier stage) and Addis Ababa University (current, highlighted with a "Final Year" badge and glow). Scroll-reveal animations fade each card in as you scroll to it.
+- **New Education section** (`#education`): a vertical timeline with two entries — Holy Angels School (earlier stage) and Addis Ababa University (current, highlighted). Uses the exact same `card-brutal` styling as every other card on the site (thick border, hard offset shadow, lime accents) — no separate visual language. Scroll-reveal animations fade each card in as you scroll to it.
 - **Nav order**: now matches the actual top-to-bottom section order on the page — Education → Services → Use Cases → About me.
 
 ### A note on the scroll-reveal bug (in case you add more `data-reveal` elements later)

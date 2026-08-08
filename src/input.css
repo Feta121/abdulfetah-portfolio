@@ -26,11 +26,6 @@
     --accent-text: #7ca81b;
     --shadow-hard: rgba(26, 26, 26, 1);
     --shadow-hero: rgba(26, 26, 26, 0.1);
-    --glass-bg: rgba(255, 255, 255, 0.55);
-    --glass-bg-strong: rgba(255, 255, 255, 0.75);
-    --glass-border: rgba(26, 26, 26, 0.1);
-    --accent-teal: #0d9488;
-    --accent-blue: #2563eb;
   }
 
   html.dark {
@@ -56,11 +51,6 @@
     --accent-text: #b1ff33;
     --shadow-hard: rgba(0, 0, 0, 1);
     --shadow-hero: rgba(0, 0, 0, 0.5);
-    --glass-bg: rgba(255, 255, 255, 0.055);
-    --glass-bg-strong: rgba(255, 255, 255, 0.09);
-    --glass-border: rgba(255, 255, 255, 0.12);
-    --accent-teal: #2dd4bf;
-    --accent-blue: #60a5fa;
   }
 
   body {
@@ -138,50 +128,6 @@
   .policy-list li::before {
     content: "";
     @apply absolute left-0 top-[0.6em] w-2 h-2 rounded-full bg-lime;
-  }
-
-  /* ---- Education timeline (premium glassmorphism) ---- */
-  .glass-card {
-    background: var(--glass-bg);
-    border: 1px solid var(--glass-border);
-    backdrop-filter: blur(20px);
-    -webkit-backdrop-filter: blur(20px);
-  }
-  .glass-card-strong {
-    background: var(--glass-bg-strong);
-    border: 1px solid var(--glass-border);
-    backdrop-filter: blur(24px);
-    -webkit-backdrop-filter: blur(24px);
-  }
-
-  .timeline-line {
-    background: linear-gradient(
-      to bottom,
-      transparent 0%,
-      var(--accent-teal) 8%,
-      var(--accent-blue) 50%,
-      var(--accent-teal) 92%,
-      transparent 100%
-    );
-    background-size: 100% 200%;
-    animation: timeline-flow 6s linear infinite;
-  }
-  @keyframes timeline-flow {
-    0% { background-position: 0% 0%; }
-    100% { background-position: 0% 200%; }
-  }
-
-  .timeline-dot-glow {
-    box-shadow: 0 0 0 4px var(--background), 0 0 24px 4px color-mix(in srgb, var(--accent-teal) 55%, transparent);
-    animation: dot-pulse 3s ease-in-out infinite;
-  }
-  @keyframes dot-pulse {
-    0%, 100% { box-shadow: 0 0 0 4px var(--background), 0 0 16px 2px color-mix(in srgb, var(--accent-teal) 45%, transparent); }
-    50% { box-shadow: 0 0 0 4px var(--background), 0 0 28px 6px color-mix(in srgb, var(--accent-blue) 55%, transparent); }
-  }
-
-  .badge-current {
-    background: linear-gradient(90deg, var(--accent-teal), var(--accent-blue));
   }
 
   /* Scroll-reveal (JS toggles .is-visible via IntersectionObserver) */

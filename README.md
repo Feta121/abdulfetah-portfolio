@@ -102,6 +102,10 @@ deploy time since `dist/output.css` is already compiled.
 - **Nav copy**: "About us" → "About me" everywhere (nav, mobile menu, footer)
 - **Theme toggle fix**: the knob now actually slides (28px) when you switch themes — an earlier edit had silently dropped the CSS rule that moved it, so the colors changed but the switch looked frozen. Fixed by using Tailwind's `dark:` variant directly instead of a hand-written override, which is also more robust against this class of bug.
 - **New Education section** (`#education`): a vertical timeline with two entries — Holy Angels School (earlier stage) and Addis Ababa University (current, highlighted). Uses the exact same `card-brutal` styling as every other card on the site (thick border, hard offset shadow, lime accents) — no separate visual language. Scroll-reveal animations fade each card in as you scroll to it.
+- **Favicon**: added a full icon set (`favicon/` folder) generated from your `<>` bracket mark — covers browser tabs, iOS home screen, and Android/PWA icons.
+- **Fixed: "Mobile App Development" card was broken in both themes.** The card's "Learn more" text and icon circle were invisible, and hovering showed no visible change. Root cause: `.card-brutal` had a background color baked directly into its own CSS rule, which — due to how Tailwind orders compiled CSS — silently overrode the card's own `bg-on-surface` utility class every time, regardless of what was written in the HTML. Fixed by making `.card-brutal` background-agnostic (border/shadow/radius only) and giving every card its background via an explicit utility class in the HTML, which is now the *only* thing setting that color, so there's no more hidden collision. Verified with actual computed-style checks (not just visually) in both themes.
+- **"Learn more" links** on the four Services cards now scroll to the Contact section.
+- **Footer copyright year** updated to 2026.
 - **Nav order**: now matches the actual top-to-bottom section order on the page — Education → Services → Use Cases → About me.
 
 ### A note on the scroll-reveal bug (in case you add more `data-reveal` elements later)
